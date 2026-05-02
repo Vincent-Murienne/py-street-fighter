@@ -3,7 +3,7 @@
 ## Description
 
 **py-street-fighter** est un projet Python inspiré du célèbre jeu de combat *Street Fighter*.
-L’objectif est de recréer une version simplifiée du gameplay avec les personnages de Ryu et Ken, des attaques et un système de combat.
+Réalisé au lycée avec deux amis, l'objectif était de recréer une version simplifiée du gameplay avec les personnages de Ryu et Ken, des attaques et un système de combat en python grâce à la bibliothèque pygame.
 
 ---
 
